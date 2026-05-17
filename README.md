@@ -15,40 +15,37 @@ A modern C++23 library for efficient spatial data organization and processing us
 ## Project Structure
 
 ```
-oktal/
-├── include/oktal/           # Public header files
-│   ├── geometry/            # Geometric primitives and operations
-│   │   ├── Box.hpp          # 3D axis-aligned bounding box
-│   │   ├── Vec.hpp          # 3D vector type
-│   │   └── PeriodicBox.hpp  # Box with periodic boundary conditions
-│   ├── octree/              # Octree data structures
-│   │   ├── CellOctree.hpp   # Main octree implementation
-│   │   ├── CellGrid.hpp     # Grid-based cell organization
-│   │   ├── MortonIndex.hpp  # Space-filling curve indexing
-│   │   └── OctreeGeometry.hpp # Geometric octree utilities
-│   └── io/                  # Input/Output operations
-│       └── VtkExport.hpp    # VTK format export
-├── src/                     # Implementation files
-│   ├── geometry/            # Geometry implementation
-│   ├── octree/              # Octree implementation
-│   └── io/                  # I/O implementation
-├── apps/                    # Example applications
-│   ├── create-htgfile.cpp   # HTG file creation utility
-│   └── poisson.cpp          # Poisson problem solver example
-├── tests/                   # Test suite
-│   ├── task1/               # Milestone 1 tests
-│   ├── task2/               # Milestone 2 tests
-│   ├── task3/               # Milestone 3 tests
-│   ├── task4/               # Milestone 4 tests
-│   └── task5/               # Milestone 5 tests
+include/                     # Public header files
+├── oktal/                   # Library headers exposed to users
+│   ├── data/
+│   ├── geometry/
+│   ├── io/
+│   ├── lbm/
+│   └── octree/
+src/                         # Implementation files and library sources
+├── geometry/
+├── io/
+├── octree/
+├── src/                     # Nested implementation tree used by the build
 └── CMakeLists.txt           # Main build configuration
+apps/                        # Example applications
+├── create-htgfile.cpp       # HTG file creation utility
+└── poisson.cpp              # Poisson problem solver example
+tests/                       # Test suite
+├── task1/
+├── task2/
+├── task3/
+├── task4/
+└── task5/
+clang_tidy.sh                # Static analysis helper script
 ```
 
 ## Requirements
 
 - C++23 compliant compiler (GCC 14+, Clang 17+, or MSVC 17.4+)
 - CMake 3.31 or higher
-- External dependency: advpt-helpers (automatically fetched during build)
+- External dependency: `advpt-helpers`
+  - automatically downloaded and configured by CMake via `FetchContent`
 
 ## Building the Project
 
