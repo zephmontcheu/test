@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=/snap/cmake/1531/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/zephm/num_lib/AdvPt/build/CMakeFiles/fc-stamp/advpt-helpers/download-advpt-helpers.cmake;COMMAND;/snap/cmake/1531/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/zephm/num_lib/AdvPt/build/CMakeFiles/fc-stamp/advpt-helpers/verify-advpt-helpers.cmake;COMMAND;/snap/cmake/1531/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/zephm/num_lib/AdvPt/build/CMakeFiles/fc-stamp/advpt-helpers/extract-advpt-helpers.cmake
+source_dir=/home/zephm/num_lib/AdvPt/build/_deps/advpt-helpers-src
+work_dir=/home/zephm/num_lib/AdvPt/build/_deps
+url(s)=https://teaching.pages.i10git.cs.fau.de/advpt-exercise-ws2526/assets/advpt-helpers.tar.gz
+hash=
+      no_extract=
+
